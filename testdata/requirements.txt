@@ -16,7 +16,7 @@ colorama==0.4.6
     # via
     #   build
     #   click
-idna==3.20
+idna==3.21
     # via requests
 packaging==26.4
     # via build
